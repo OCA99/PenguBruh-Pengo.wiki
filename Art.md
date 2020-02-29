@@ -8,3 +8,7 @@ Intro:
 Miscellaneous:
 
 ![Miscellaneous](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Miscellaneous.png)
+
+Characters:
+
+![Characters](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Pengos.png)
