@@ -1,1 +1,1 @@
-![](file:///D:/Projecte/Photo/Drawing%20Maze.jpg)
+![](https://archive.org/serve/arcade_pengo/arcade_pengo_screenshot.gif)
