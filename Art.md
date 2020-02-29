@@ -5,10 +5,14 @@ Intro:
 
 ![Intro](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Intro.png)
 
-Miscellaneous:
-
-![Miscellaneous](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Miscellaneous.png)
-
 Characters:
 
 ![Characters](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Pengos.png)
+
+Stages: 
+
+![Stages](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Stages.png)
+
+Miscellaneous:
+
+![Miscellaneous](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Miscellaneous.png)
