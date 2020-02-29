@@ -1,1 +1,1 @@
-s
+![](file:///D:/Projecte/Photo/Drawing%20Maze.jpg)
