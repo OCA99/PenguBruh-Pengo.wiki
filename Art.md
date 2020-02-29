@@ -3,4 +3,8 @@ Pengo’s art style is quite simple, it aims for a clear interface, to make ever
 ## Sprites
 Intro: 
 
-![](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Intro.png)
+![Intro](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Intro.png)
+
+Miscellaneous:
+
+![Miscellaneous](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Miscellaneous.png)
