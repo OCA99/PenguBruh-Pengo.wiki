@@ -1,4 +1,4 @@
 ## Mood Analysis
 Pengo’s art style is quite simple, it aims for a clear interface, to make every kind of sprite easy to recognize. The variety of colors has the same objective as the sprite’s design. Also, the variety of colors is pretty limited, not using a lot more than the four main colors that the user can appreciate easily in every stage. The use of blues and the fact that the main character is a penguin clearly locates the game in a glacier. With all these aspects, Pengo’s overall art mood is friendly and innocent, embracing players from all ages. 
 ## Sprites
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.elindependiente.com%2Ffuturo%2F2020%2F02%2F29%2F29-de-febrero-por-que-2020-es-ano-bisiesto%2F&psig=AOvVaw0Dz6M-JkF2X3a9eZsx-eSn&ust=1583084559831000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNiXlNin9-cCFQAAAAAdAAAAABAD)
+![se](https://www.elindependiente.com/wp-content/uploads/2020/02/a%C3%B1obisiesto-1440x808.jpg)
