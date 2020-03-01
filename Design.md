@@ -21,21 +21,21 @@ The enemy one and the player’s one are the smallest and they can coincide in t
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/BreakingBlocks.JPG)
 
-* *Make the walls shake*
+* *Make the walls shake:*
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/shake.JPG)
 
 **Killing Enemies**
 
-*  *Crushing them with ice blocks*:
+*  *Crushing them with ice blocks:*
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Bees%20Dying.JPG)
 
-*  *Stunning them with the wall and going over*:
+*  *Stunning them with the wall and going over:*
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/stunning.JPG)
 
-* Breaking blocks that cointains Sno-Bees eggs:
+* *Breaking blocks that cointains Sno-Bees eggs:*
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/egg%20vreack.JPG)
 
