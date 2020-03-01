@@ -13,6 +13,7 @@ You can destroy them by:
 *  *Crushing them with ice blocks*.
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Bees%20Dying.JPG)
 *  *Stunning them with the wall and going over*.
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/stunning.JPG)
 
 
 
