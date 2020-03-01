@@ -59,8 +59,13 @@ You can interact with the blocks pushing them
 
 ### Non movement objects
 *Special Block:*
+
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/special.png)
+
 *Wall Block:*
+
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/wall.png)
+
 *Regular Block:*
+
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/block.png)
