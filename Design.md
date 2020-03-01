@@ -11,6 +11,8 @@ Increases as the player advance,the factors are the speed of the enemies, the nu
 ### Sno-Bees are the enemies of the game.
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/snobees.png)
 
+Sno-Bee Eggs: In every maze configuration there are sno-bee eggs randomly scattered in various places among the ice blocks. At the beginning of each round the sno-bee eggs show themselves by illuminating the ice blocks in which they are hiding. There are eight sno-bee eggs in the first two rounds, ten eggs in rounds three and four, and 12 eggs in each round thereafter. Every time one of the active sno-bees is killed, one of the eggs hatches and makes a new sno-bee. While it is impossible to exactly determine which one of the sno-bee eggs will hatch next, it usually is the egg nearest to Pengo.
+
 ## Collision Layout:
 As we see in the photo above, the collision layout consists in simple squares, the bigger one attached to the walls and the little ones to the blocks, those one can’t be surpassed.
 The enemy one and the player’s one are the smallest and they can coincide in the same place and interact (damage).
