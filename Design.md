@@ -39,5 +39,11 @@ The enemy one and the player’s one are the smallest and they can coincide in t
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/egg%20vreack.JPG)
 
+**Interaction between blocks**
+
+* *Special Blocks
+
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/10.000PTS.JPG)
+
 
 
