@@ -57,8 +57,8 @@ You can interact with the blocks pushing them
 
 ## Objects:
 
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/special.png)
 
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/wall.png)
 
-
-
-
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/block.png)
