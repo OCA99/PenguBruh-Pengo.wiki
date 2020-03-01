@@ -78,3 +78,6 @@ You can interact with the blocks pushing them
 
 ## Controls:
 
+Basic controls with W,A,S,D for movement.
+E to interact 
+ESC to open menú
