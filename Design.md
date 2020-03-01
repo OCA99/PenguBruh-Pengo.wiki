@@ -18,7 +18,7 @@ The enemy one and the player’s one are the smallest and they can coincide in t
 **Interaction with the layout**
 
 * *Breaking Blocks:*
-
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/BreakingBlocks.JPG)
 * *Make the walls shake*
 
 **Killing Enemies**
