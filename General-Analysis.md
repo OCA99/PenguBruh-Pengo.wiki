@@ -2,7 +2,7 @@ Pengo is a puzzle maze game. This genre is based on controlling a character in o
 
 Pengo counts with a cpu which is an 8-bit microprocessor, Zilog Z80. Besides that, the display of the game is 224 x 288 in vertical using 50 or 60 frames per second.
 
-![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Technical2.png)
+**This are the publication of the game in different platforms and years.**![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Technical2.png) 
 
 
 History of the game: Smash Tv was created originally by Eugene Jarvis(designer) and Mark Turmell(programmer) from Williams Company and  released it on April 1990. The game
