@@ -10,7 +10,7 @@ Difficulty increases as the player advance,the factors are the speed of the enem
 
 You can destroy them by: 
 
-*  `Crushing them with ice blocks.
+*  Crushing them with ice blocks.
 *  `Stunning them with the wall and going over.
 
 
