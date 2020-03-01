@@ -53,6 +53,8 @@ When you push all the special blocks of the level together you gain 10k points.
 
 You can interact with the blocks pushing them
 
+![](https://github.com/OCA99/projecte1-CITM/blob/master/aaaaaaaaaa.JPG)
+
 
 
 
