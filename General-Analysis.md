@@ -1,4 +1,4 @@
-# General Analysis
+# Introduction
 Pengo is a puzzle maze game. This genre is based on controlling a character in order to solve a puzzle. The types of puzzles can test many problem-solving skills including logic, pattern recognition, sequence solving, spatial recognition, and word completion. There are similar games to Pengo, for example, _Amidar (1981)_, _Mr. Do! (1982)_ or _Three Wonders (1991)_. The game was commercialised with [Tv Ads](https://www.solvalou.com/static/images/arcade/reviews/382.jpg), [magazines](http://www.atarimania.com/pubs/hi_res/championnat_france_atari.jpg), [posters](http://www.atarimania.com/pubs/hi_res/atari_smash_hits_pengo_ad_atari_2600_5200.jpg)...
 
 # Technical Profile
