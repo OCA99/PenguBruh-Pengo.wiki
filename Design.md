@@ -27,8 +27,6 @@ The enemy one and the player’s one are the smallest and they can coincide in t
 
 **Killing Enemies**
 
-You can destroy them by: 
-
 *  *Crushing them with ice blocks*.
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Bees%20Dying.JPG)
