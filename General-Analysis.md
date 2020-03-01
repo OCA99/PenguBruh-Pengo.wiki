@@ -1,14 +1,14 @@
-# GENERAL ANALYSIS
+# General Analysis
 Pengo is a puzzle maze game. This genre is based on controlling a character in order to solve a puzzle. The types of puzzles can test many problem-solving skills including logic, pattern recognition, sequence solving, spatial recognition, and word completion. There are similar games to Pengo, for example, _Amidar(1981)_, _Mr.Do!(1982)_ or _Three Wonders(1991)_. The game was commercialized with [Tv Ads ](https://www.solvalou.com/static/images/arcade/reviews/382.jpg), [magazines](http://www.atarimania.com/pubs/hi_res/championnat_france_atari.jpg), [posters](http://www.atarimania.com/pubs/hi_res/atari_smash_hits_pengo_ad_atari_2600_5200.jpg)...
 
-# TECHNICAL PROFILE
+# Technical Profile
 Pengo counts with a cpu which is an 8-bit microprocessor, Zilog Z80. Besides that, the display of the game is 224 x 288 in vertical using 50 or 60 frames per second.
 
 **This are the publication of the game in different platforms and years.**
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Technical2.png) 
 
-# HISTORY 
+# History
 This game was created originally by Coreland and published by Sega in 1982. Pengo was the second game in arcade game history to feature animated interlude. Only one official sequel to Pengo, named Pepenga Pengo was authorized. This sequel was created by Atari in 1995, and its release was restricted to Japan. Two updated versions of the original, including a 3D version of Pengo were released in the 2000’s.
 
 Coreland now goes by the name Banpresto. Because this arcade classic was received well by audiences, Sega ported the game to the Commodore 64, Atari 2600 and other home gaming systems. Around the time that Sega began to get into the hand-held gaming system market, the company decided to include Pengo as a featured title. Bandai Electronics was responsible for the manufacturing of all hand-held consoles that featured Pengo.
