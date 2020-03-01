@@ -8,6 +8,14 @@ Difficulty increases as the player advance,the factors are the speed of the enem
 ## Enemies: 
 ### Sno-Bees are the enemies of the game.
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/snobees.png)
+
+## Collision Layout
+As we see in the photo above, the collision layout consists in simple squares, the bigger one attached to the walls and the little ones to the blocks, those one can’t be surpassed.
+The enemy one and the player’s one are the smallest and they can coincide in the same place and interact (damage).
+
+## Mechanics
+
+* Killing Enemies
 You can destroy them by: 
 
 *  *Crushing them with ice blocks*.
@@ -18,10 +26,5 @@ You can destroy them by:
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/stunning.JPG)
 
-
-
-## Collision Layout
-As we see in the photo above, the collision layout consists in simple squares, the bigger one attached to the walls and the little ones to the blocks, those one can’t be surpassed.
-The enemy one and the player’s one are the smallest and they can coincide in the same place and interact (damage).
 
 
