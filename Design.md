@@ -41,7 +41,7 @@ The enemy one and the player’s one are the smallest and they can coincide in t
 
 **Interaction with and between blocks**
 
-* Special Blocks
+* *Special Blocks*
 
 When you push all the special blocks of the level together you gain 10k points.
 
