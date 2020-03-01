@@ -6,9 +6,14 @@ The narrative is poor as it is an Arcade game without storyline, it’s a pengui
 Difficulty increases as the player advance,the factors are the speed of the enemies, the number of enemies and the limitation of the space without blocks, there is no power ups in the game as it make it more difficult.
 
 ## Enemies: 
-Sno-Bees are the enemies of the game, you can destroy them by several ways:
+Sno-Bees are the enemies of the game.
 
-Crushing them with ice blocks | Stunning them with the wall and going over 
+You can destroy them by: 
+--- | --- 
+*Crushing them with ice blocks.
+* | `Stunning them with the wall and going over.
+` 
+1 | 2 
 
 ## Collision Layout
 As we see in the photo above, the collision layout consists in simple squares, the bigger one attached to the walls and the little ones to the blocks, those one can’t be surpassed.
