@@ -4,18 +4,18 @@ The narrative is poor as it is an Arcade game without storyline, it’s a pengui
 ### Levels - They are 16 (15 x 13) randomly generated levels.
 ![Lvl2](https://github.com/OCA99/projecte1-CITM/blob/master/Lvl2.JPG)
 
-## Difficulty
+## Difficulty:
 Increases as the player advance,the factors are the speed of the enemies, the number of enemies and the limitation of the space without blocks, there is no power ups in the game as it make it more difficult.
 
 ## Enemies: 
 ### Sno-Bees are the enemies of the game.
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/snobees.png)
 
-## Collision Layout
+## Collision Layout:
 As we see in the photo above, the collision layout consists in simple squares, the bigger one attached to the walls and the little ones to the blocks, those one can’t be surpassed.
 The enemy one and the player’s one are the smallest and they can coincide in the same place and interact (damage).
 
-## Mechanics
+## Mechanics:
 
 **Interaction with the layout**
 
