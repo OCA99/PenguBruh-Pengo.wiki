@@ -1,5 +1,5 @@
 # GENERAL ANALYSIS
-Pengo is a puzzle maze game. This genre is based on controlling a character in order to solve a puzzle. The types of puzzles can test many problem-solving skills including logic, pattern recognition, sequence solving, spatial recognition, and word completion. There are similar games to Pengo, for example, _Amidar(1981)_, _Mr.Do!(1982)_ or _Three Wonders(1991)_. The game was commercialized with Tv ads, magazines,[posters](http://www.atarimania.com/pubs/hi_res/atari_smash_hits_pengo_ad_atari_2600_5200.jpg)...
+Pengo is a puzzle maze game. This genre is based on controlling a character in order to solve a puzzle. The types of puzzles can test many problem-solving skills including logic, pattern recognition, sequence solving, spatial recognition, and word completion. There are similar games to Pengo, for example, _Amidar(1981)_, _Mr.Do!(1982)_ or _Three Wonders(1991)_. The game was commercialized with Tv ads, [magazines](http://www.atarimania.com/pubs/hi_res/championnat_france_atari.jpg),[posters](http://www.atarimania.com/pubs/hi_res/atari_smash_hits_pengo_ad_atari_2600_5200.jpg)...
 
 # TECHNICAL PROFILE
 Pengo counts with a cpu which is an 8-bit microprocessor, Zilog Z80. Besides that, the display of the game is 224 x 288 in vertical using 50 or 60 frames per second.
