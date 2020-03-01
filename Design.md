@@ -1,4 +1,4 @@
-![](https://www.youtube.com/watch?v=OAthbmjzhq8)# Narrative
+# Narrative
 The narrative is poor as it is an Arcade game without storyline, it’s a penguin based game which objective is reaching the highest number of points, it’s important to say that Pengo, was the first character of SEGA.
 # Analysis
 Levels - They are 16 (15 x 13) randomly generated levels.
