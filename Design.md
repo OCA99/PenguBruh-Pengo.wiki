@@ -7,7 +7,7 @@ Difficulty increases as the player advance,the factors are the speed of the enem
 
 ## Enemies: 
 ### Sno-Bees are the enemies of the game.
-
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/snobees.png)
 You can destroy them by: 
 
 *  *Crushing them with ice blocks*.
