@@ -39,9 +39,11 @@ The enemy one and the player’s one are the smallest and they can coincide in t
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/egg%20vreack.JPG)
 
-**Interaction between blocks**
+**Interaction with and between blocks**
 
 * *Special Blocks
+
+When you push all the special blocks of the level together you gain 10k points.
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/10.000PTS.JPG)
 
