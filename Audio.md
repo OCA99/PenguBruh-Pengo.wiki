@@ -1,4 +1,4 @@
-# **MUSIC**
+# Music
    
 
 | Theme         |      Screenshot      |  Theme         |      Screenshot      | 
@@ -7,8 +7,8 @@
 | [Intermission](https://github.com/OCA99/projecte1-CITM/blob/master/Themes/Intermission.ogg) | ![Intermission](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Intermission.PNG) | [Name Entry](https://github.com/OCA99/projecte1-CITM/blob/master/Themes/Name%20Entry.ogg) | ![Name Entry](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Name%20Entry.png)      |
 
 
-# **FX**
-## **General**
+# FX
+## General
 [Act Start](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Act%20Start.wav)
 
 [Act Clear](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Act%20Clear.wav)
@@ -19,7 +19,7 @@
 
 [Time Bonus](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Time%20Bonus%20-%20Extend.wav)
 
-## **Gameplay**
+## Gameplay
 [Block Stopped](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Block%20Stopped.wav)
 
 [Diamond Blocks Lined Up](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Diamond%20Blocks%20Lined%20Up.wav)
@@ -32,7 +32,7 @@
 
 [Push Outside Walls](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Push%20Outside%20Walls.wav)
 
-## **Snow-Bee Related**
+## Snow-Bee Related
 [One Snow-Bee Left](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/One%20Snow-Bee%20Left.wav)
 
 [Snow-Bee Egg Destroyed](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Snow-Bee%20Egg%20Destroyed.wav)
