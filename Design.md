@@ -15,11 +15,11 @@ The enemy one and the player’s one are the smallest and they can coincide in t
 
 ## Mechanics
 
-** Interaction with the layout**
+**Interaction with the layout**
 
-* * Breaking Blocks:
+* *Breaking Blocks:*
 
-* * Make the walls shake
+* *Make the walls shake*
 
 **Killing Enemies**
 
