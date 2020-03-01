@@ -59,6 +59,23 @@ You can interact with the blocks pushing them
 
 **Scoring**
 
+*Vibrating a wall	30 points
+*Smashing an ice block	30 points
+*Smashing an Sno-bee egg	500 points
+*Walking over a stunned Sno-bee	100 points
+*Killing a Sno-bee with an ice block	400 points
+*Killing 2 Sno-bees at once with an ice block	1,600 points
+*Killing 3 Sno-bees at once with an ice block	3,200 points
+*Killing 4 Sno-bees at once with an ice block	6,400 points
+*Line up the 3 diamond blocks in the middle	10,000 points
+*Line up the 3 diamond blocks against a wall	5,000 points
+*Completing screen in 1-20 seconds	5,000 bonus points
+*Completing screen in 20-29 seconds	2,000 bonus points
+*Completing screen in 30-39 seconds	1,000 bonus points
+*Completing screen in 40-49 seconds	500 bonus points
+*Completing screen in 50-59 seconds	10 bonus points
+
+
 ## Objects:
 
 ### Non movement objects
