@@ -49,5 +49,11 @@ When you push all the special blocks of the level together you gain 10k points.
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/10.000PTS.JPG)
 
+* *Pushing Blocks*
+
+You can interact with the blocks pushing them
+
+
+
 
 
