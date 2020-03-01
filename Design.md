@@ -3,7 +3,9 @@ The narrative is poor as it is an Arcade game without storyline, it’s a pengui
 # Analysis
 ### Levels - They are 16 (15 x 13) randomly generated levels.
 ![Lvl2](https://github.com/OCA99/projecte1-CITM/blob/master/Lvl2.JPG)
-Difficulty increases as the player advance,the factors are the speed of the enemies, the number of enemies and the limitation of the space without blocks, there is no power ups in the game as it make it more difficult.
+
+## Difficulty
+Increases as the player advance,the factors are the speed of the enemies, the number of enemies and the limitation of the space without blocks, there is no power ups in the game as it make it more difficult.
 
 ## Enemies: 
 ### Sno-Bees are the enemies of the game.
