@@ -7,25 +7,14 @@ Pengo counts with a cpu which is an 8-bit microprocessor, Zilog Z80. Besides tha
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Technical2.png) 
 
 
-History of the game: Pengo was created originally by Coreland and published by Sega in 1982. Pengo was the second game in arcade game history to feature animated interlude.
+This game was created originally by Coreland and published by Sega in 1982. Pengo was the second game in arcade game history to feature animated interlude. Only one official sequel to Pengo, named Pepenga Pengo was authorized. This sequel was created by Atari in 1995, and its release was restricted to Japan. Two updated versions of the original, including a 3D version of Pengo were released in the 2000’s.
+
+Coreland now goes by the name Banpresto. Because this arcade classic was received well by audiences, Sega ported the game to the Commodore 64, Atari 2600 and other home gaming systems. Around the time that Sega began to get into the hand-held gaming system market, the company decided to include Pengo as a featured title. Bandai Electronics was responsible for the manufacturing of all hand-held consoles that featured Pengo.
+
+The theme music to Pengo was written by Gershon Kingsley. Up’n Down, another video game published by Sega in the early 1980s also makes use of the Pengo character. Players that performed exceptionally well were able to catch a brief glimpse of Pengo after the first few boards.
+
+A handful of Pengo clones also came out in the early 1980s, but none of them became as popular as the original title. Pengo can be played with either one or two players.
  
-Bandera de Japón Septiembre de 1982
-Juego electrónico portátil
-LCD
-Bandera de Japón 1982
-VFD
-Bandera de Japón 1983
-C64, Atari 8-bit, 5200
-1983
-Atari 2600
-1984
-Game Gear
-Bandera de Japón 6 de octubre de 1990
-Bandera de Unión Europea 1991
-Teléfonos móviles
-Bandera de Japón 2001
-BlackBerry
-2009
 
 
 
