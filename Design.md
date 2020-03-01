@@ -9,11 +9,11 @@ Difficulty increases as the player advance,the factors are the speed of the enem
 Sno-Bees are the enemies of the game.
 
 You can destroy them by: 
---- | --- 
-*Crushing them with ice blocks.
+
+* | Crushing them with ice blocks.
 * | `Stunning them with the wall and going over.
-` 
-1 | 2 
+
+
 
 ## Collision Layout
 As we see in the photo above, the collision layout consists in simple squares, the bigger one attached to the walls and the little ones to the blocks, those one can’t be surpassed.
