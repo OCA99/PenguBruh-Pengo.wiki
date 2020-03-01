@@ -15,6 +15,12 @@ The enemy one and the player’s one are the smallest and they can coincide in t
 
 ## Mechanics
 
+** Interaction with the layout**
+
+* * Breaking Blocks:
+
+* * Make the walls shake
+
 **Killing Enemies**
 
 You can destroy them by: 
