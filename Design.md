@@ -109,7 +109,11 @@ You can interact with the blocks pushing them
 
 *Pengo*
 
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/pengo.png)
+
 *Sno-Bees*
+
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/blob.png)
 
 ## Controls:
 
