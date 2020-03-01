@@ -2,7 +2,9 @@ Pengo is a puzzle maze game. This genre is based on controlling a character in o
 
 Pengo counts with a cpu which is an 8-bit microprocessor, Zilog Z80. Besides that, the display of the game is 224 x 288 in vertical using 50 or 60 frames per second.
 
-**This are the publication of the game in different platforms and years.**![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Technical2.png) 
+**This are the publication of the game in different platforms and years.**
+
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Technical2.png) 
 
 
 History of the game: Pengo was created originally by Coreland and published by Sega in 1982. Pengo was the second game in arcade game history to feature animated interlude.
