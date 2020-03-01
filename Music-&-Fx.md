@@ -33,3 +33,14 @@
 [Push Outside Walls](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Push%20Outside%20Walls.wav)
 
 ## **Snow-Bee Related**
+[One Snow-Bee Left](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/One%20Snow-Bee%20Left.wav)
+
+[Snow-Bee Egg Destroyed](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Snow-Bee%20Egg%20Destroyed.wav)
+
+[Snow-Bee Spawning](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Snow-Bee%20Spawning.wav)
+
+[Snow-Bee Squashed](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Snow-Bee%20Squashed.wav)
+
+[Snow-Bee Stunned](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Snow-Bee%20Stunned.wav)
+
+[Touch Snow-Bee](https://github.com/OCA99/projecte1-CITM/blob/master/Fx/Touch%20Snow-Bee.wav)
