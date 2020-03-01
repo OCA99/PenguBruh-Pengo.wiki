@@ -11,6 +11,9 @@ Pengo is an arcade game developed by Coreland and published by Sega in 1982. The
 
 ### Index
 * [General Analysis](https://github.com/OCA99/projecte1-CITM/wiki/General-Analysis)
+  * [Introduction](https://github.com/OCA99/projecte1-CITM/wiki/General-Analysis#general-analysis)
+  * [Technical Profile](https://github.com/OCA99/projecte1-CITM/wiki/General-Analysis#technical-profile)
+  * [History](https://github.com/OCA99/projecte1-CITM/wiki/General-Analysis#history)
 * [Design](https://github.com/OCA99/projecte1-CITM/wiki/Design)
 * [UI](https://github.com/OCA99/projecte1-CITM/wiki/UI)
   * [Menus](https://github.com/OCA99/projecte1-CITM/wiki/UI#Menus)
