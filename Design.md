@@ -2,7 +2,7 @@
 The narrative is poor as it is an Arcade game without storyline, it’s a penguin based game which objective is reaching the highest number of points, it’s important to say that Pengo, was the first character of SEGA.
 # Analysis
 Levels - They are 16 (15 x 13) randomly generated levels.
-
+![](C:\Users\Sanchez\Desktop\PengoLEVELS\Lvl2)
 Difficulty increases as the player advance,the factors are the speed of the enemies, the number of enemies and the limitation of the space without blocks, there is no power ups in the game as it make it more difficult.
 
 ## Enemies: 
