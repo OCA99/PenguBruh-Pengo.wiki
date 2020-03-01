@@ -15,7 +15,7 @@ The enemy one and the player’s one are the smallest and they can coincide in t
 
 ## Mechanics
 
-**Killing Enemies
+**Killing Enemies**
 You can destroy them by: 
 
 *  *Crushing them with ice blocks*.
