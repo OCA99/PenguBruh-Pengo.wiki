@@ -27,5 +27,9 @@ You can destroy them by:
 
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/stunning.JPG)
 
+* Breaking blocks that cointains Sno-Bees eggs
+
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/egg%20vreack.JPG)
+
 
 
