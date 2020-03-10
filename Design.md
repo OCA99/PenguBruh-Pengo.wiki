@@ -2,12 +2,12 @@
 The narrative is poor as it is an Arcade game without storyline, it’s a penguin based game which objective is reaching the highest number of points, it’s important to say that Pengo, was the first character of SEGA.
 # Analysis
 ### Levels - They are 16 (15 x 13) randomly generated levels.
-![Lvl2](https://github.com/OCA99/projecte1-CITM/blob/master/Lvl2.JPG)
+![Lvl2](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Lvl2.JPG)
 
 ## Difficulty:
 Increases as the player advance,the factors are the speed of the enemies, the number of enemies and the limitation of the space without blocks, there is no power ups in the game as it make it more difficult.
 
-## Enemies: 
+## Enemies:
 ### Sno-Bees are the enemies of the game.
 ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/snobees.png)
 
@@ -55,7 +55,7 @@ When you push all the special blocks of the level together you gain 10k points.
 
 You can interact with the blocks pushing them
 
-![](https://github.com/OCA99/projecte1-CITM/blob/master/aaaaaaaaaa.JPG)
+![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/aaaaaaaaaa.JPG)
 
 **Scoring**
 
