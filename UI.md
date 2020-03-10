@@ -16,4 +16,4 @@ The in game UI displays information about score for players 1 and 2, highscore, 
 
 # Spritesheet
 
-![Miscellaneous](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Miscellaneous.png)
+![Miscellaneous](https://github.com/OCA99/projecte1-CITM/blob/master/Pengo/Pengo/assets/sprites/Miscellaneous.png)

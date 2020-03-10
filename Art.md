@@ -3,20 +3,20 @@ Pengo’s art style is quite simple, it aims for a clear interface, to make ever
 
 Pengo's Concept Art:
 
-![Concept Art](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Pengo-Game-in-Progress2.png)
+![Concept Art](https://github.com/OCA99/projecte1-CITM/blob/master/Pengo/Pengo/assets/sprites/Pengo-Game-in-Progress2.png)
 
 # Sprites
 Characters:
 
-![Characters](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Pengos.png)
+![Characters](https://github.com/OCA99/projecte1-CITM/blob/master/Pengo/Pengo/assets/sprites/Pengos.png)
 
 Cutscenes: 
 
-![Cutscenes](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Intro.png)
+![Cutscenes](https://github.com/OCA99/projecte1-CITM/blob/master/Pengo/Pengo/assets/sprites/Intro.png)
 
 # Level Art
 To win in Pengo, the player has to go through 16 different stages in one game, with increasing difficulty. These are different every run, meaning that every game will have different stages, not following the usual "premade levels" design. That’s due to the fact that the maze, the enemies and all the other are created randomly every time. Despite this, and due to the fact that the randomizer code is so simple, the maze's pattern can be repeated sometimes. Every pair level, a cutscene is shown and once the player beats the 16th level, it returns to the first one.
 
 Tileset: 
 
-![Tileset](https://github.com/OCA99/projecte1-CITM/blob/master/Sprites/Stages.png)
+![Tileset](https://github.com/OCA99/projecte1-CITM/blob/master/Pengo/Pengo/assets/sprites/Stages.png)
