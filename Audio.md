@@ -3,7 +3,7 @@
 
 | Theme         |      Screenshot      |  Theme         |      Screenshot      | 
 | ------------- |:-------------:| ------------- |:-------------:|
-| [Popcorn](https://github.com/OCA99/projecte1-CITM/tree/master/Themes/Popcorn)    | ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Main%20theme.png)| [Drawing Maze](https://github.com/OCA99/projecte1-CITM/blob/master/Pengo/Pengo/assets/themes/Drawing%20Maze.ogg)      |![Drawing Maze](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Maze.PNG)     |
+| [Popcorn](https://github.com/OCA99/projecte1-CITM/tree/master/Pengo/Pengo/assets/themes/Popcorn)    | ![](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Main%20theme.png)| [Drawing Maze](https://github.com/OCA99/projecte1-CITM/blob/master/Pengo/Pengo/assets/themes/Drawing%20Maze.ogg)      |![Drawing Maze](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Maze.PNG)     |
 | [Intermission](https://github.com/OCA99/projecte1-CITM/blob/master/Pengo/Pengo/assets/themes/Intermission.ogg) | ![Intermission](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Intermission.PNG) | [Name Entry](https://github.com/OCA99/projecte1-CITM/blob/master/Pengo/Pengo/assets/themes/Name%20Entry.ogg) | ![Name Entry](https://github.com/OCA99/projecte1-CITM/blob/master/Photo/Name%20Entry.png)      |
 
 
